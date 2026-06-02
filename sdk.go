@@ -1,6 +1,6 @@
 package meowtify
 
-import impl "meowtify-sdk-go/internal/sdk"
+import impl "github.com/Tonaxis/meowtify-sdk-go/internal/sdk"
 
 type JSONValue = impl.JSONValue
 type JSONObject = impl.JSONObject

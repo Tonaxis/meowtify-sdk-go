@@ -11,13 +11,13 @@ The Go package now mirrors the TypeScript SDK surface as closely as Go allows:
 ## Install
 
 ```sh
-go get meowtify-sdk-go
+go get github.com/Tonaxis/meowtify-sdk-go
 ```
 
 For local development inside this repository:
 
 ```go
-replace meowtify-sdk-go => ../../sdk/meowtify-sdk-go
+replace github.com/Tonaxis/meowtify-sdk-go => ../../sdk/meowtify-sdk-go
 ```
 
 ## Architecture

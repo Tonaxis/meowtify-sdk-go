@@ -1,4 +1,4 @@
-module meowtify-sdk-go
+module github.com/Tonaxis/meowtify-sdk-go
 
 go 1.22
 
